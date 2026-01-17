@@ -1,0 +1,7 @@
+{
+  "name": "AI Meme Magic",
+  "description": "A powerful meme generator that uses Gemini to search/generate high-quality templates and provides a full-featured canvas editor for custom text and graphics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
